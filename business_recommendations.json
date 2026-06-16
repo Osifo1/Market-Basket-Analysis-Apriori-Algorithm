@@ -1,0 +1,67 @@
+{
+  "product_bundling": [
+    {
+      "bundle": "Organic Cilantro + Limes",
+      "lift": 5.89,
+      "action": "Place together in produce section, offer discount when bought together"
+    },
+    {
+      "bundle": "Organic Yellow Onion + Organic Garlic",
+      "lift": 5.78,
+      "action": "Bundle as 'Soup Starter Kit' with recipe card"
+    },
+    {
+      "bundle": "Organic Hass Avocado + Organic Lemon",
+      "lift": 3.84,
+      "action": "Cross-promote for guacamole recipe"
+    }
+  ],
+  "customer_retention": [
+    {
+      "segment": "At Risk (High Value)",
+      "count": 35999,
+      "action": "Send personalized offers within 7 days, loyalty rewards"
+    },
+    {
+      "segment": "Hibernating",
+      "count": 65490,
+      "action": "Re-engagement campaign with 15% discount on next order"
+    },
+    {
+      "segment": "Champions",
+      "count": 26248,
+      "action": "VIP program, early access to new products, referral bonuses"
+    }
+  ],
+  "inventory_planning": [
+    {
+      "insight": "Produce department drives 29% of orders",
+      "action": "Allocate more shelf space, ensure stock levels"
+    },
+    {
+      "insight": "Banana appears in 15% of all baskets",
+      "action": "Always in stock, strategic placement at store entrance"
+    },
+    {
+      "insight": "High reorder rates for milk products (85-91%)",
+      "action": "Subscription/recurring delivery option"
+    }
+  ],
+  "promotion_design": [
+    {
+      "promotion": "Weekend Bundle Deals",
+      "insight": "Peak order day is Sunday",
+      "action": "Sunday-specific bundle discounts"
+    },
+    {
+      "promotion": "Morning Rush",
+      "insight": "Peak hour is 10 AM",
+      "action": "10-11 AM flash sales"
+    },
+    {
+      "promotion": "Re-order Incentive",
+      "insight": "Banana reorder rate 84%",
+      "action": "Loyalty points on repeat purchases"
+    }
+  ]
+}

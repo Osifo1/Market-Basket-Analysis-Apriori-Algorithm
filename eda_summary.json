@@ -1,0 +1,12 @@
+{
+  "total_orders": 3421083,
+  "total_customers": 206209,
+  "avg_orders_per_customer": 16.590367054784224,
+  "median_orders_per_customer": 10.0,
+  "peak_order_day": 0,
+  "peak_order_hour": 10,
+  "top_department": "produce",
+  "top_product": "Banana",
+  "min_orders_per_customer": 4,
+  "max_orders_per_customer": 100
+}

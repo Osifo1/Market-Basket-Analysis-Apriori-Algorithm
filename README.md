@@ -1,7 +1,7 @@
 # Retail Intelligence & Market Basket Analysis
 
 ## Project Overview
-This project simulates a real-world consulting engagement for a retail company operating both physical stores and an online grocery platform. The company had accumulated large volumes of transactional sales data but lacked visibility into customer purchasing behavior, product relationships, customer value, and cross-selling opportunities.
+This project analyzes retail transaction data from a company operating online grocery stores. The company had accumulated large volumes of transactional sales data but lacked visibility into customer purchasing behavior, product relationships, customer value, and cross-selling opportunities.
 
 **Objective:** Transform raw transactional data into actionable business intelligence through data analysis, customer segmentation, market basket analysis, and data-driven recommendations.
 
